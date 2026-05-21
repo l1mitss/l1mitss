@@ -1,16 +1,16 @@
-# Amar Sultan | Full-Stack Developer & Creative Director
-### 🚀 About Me
-I'm a **Full-Stack Developer** and **Creative Director** based in Dubai, focused on building high-performance digital solutions and immersive visual experiences. Whether it's architecting scalable web apps or crafting 3D animations, I bridge the gap between technical precision and creative vision.
- * 🎓 **Computer Science** at Amity University Dubai
- * 💡 **Co-Founder** of Nova Solutions
- * 🏎️ **Obsession:** Automotive design & high-performance engineering
- * 🛠️ **Past:** NASA JPL Invention Challenge participant
-# 🛠️ Technical Arsenal
-# **Languages & Core Development**
+ Amar Sultan | Full-Stack Developer & Creative Director
+🚀 About Me
+I'm a Full-Stack Developer and Creative Director based in Dubai, focused on building high-performance digital solutions and immersive visual experiences. Whether it's architecting scalable web apps or crafting 3D animations, I bridge the gap between technical precision and creative vision.
+  🎓 Computer Science at Amity University Dubai
+ 💡 Co-Founder of Nova Solutions
+ 🏎️ Obsession: Automotive design & high-performance engineering
+  🛠️ Past:NASA JPL Invention Challenge participant
+🛠️ Technical Arsenal
+ Languages & Core Development**
 <p align="left">
 <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,python,cpp,c,html,css" />
 </p>
-# Backend & Cloud Infrastructure
+ Backend & Cloud Infrastructure
 <p align="left">
 <img src="https://skillicons.dev/icons?i=firebase,supabase,postgresql,nodejs,git,github,vercel,docker" />
 </p>
