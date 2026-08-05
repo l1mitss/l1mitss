@@ -18,7 +18,7 @@ I'm a Full-Stack Developer and Creative Director based in Dubai, focused on buil
 <p align="left">
 <img src="https://skillicons.dev/icons?i=figma,blender,ae,pr,ps,ai" />
 </p>
-# 📊 GitHub Stats & Activity
+#📊 GitHub Stats & Activity
 <p align="center">
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=l1mitss&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=l1mitss&layout=compact&langs_count=7&theme=radical" />
