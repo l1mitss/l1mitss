@@ -1,27 +1,38 @@
-# Amar Sultan
+<img src="./assets/cover.svg" width="100%" alt="Amar Sultan — Frontend developer in Dubai, UAE">
 
-**Frontend developer · Dubai, UAE**  
-[LinkedIn](https://www.linkedin.com/in/amar-sultan-fedlu/) · [GitHub profile explorer](https://github.com/l1mitss/github-connector-website)
+I build web and mobile apps with **React** and **TypeScript**. I co-founded **Nova Solutions** and study Computer Science and Engineering at Amity University Dubai.
 
-I build web and mobile interfaces with React and TypeScript. I study Computer Science and Engineering at Amity University Dubai and co-founded Nova Solutions, where I work on product design and development.
+[LinkedIn ↗](https://www.linkedin.com/in/amar-sultan-fedlu/) &nbsp; · &nbsp; [Browse my code ↗](https://github.com/l1mitss/github-connector-website)
 
 ## Selected work
 
-**[GitHub profile explorer](https://github.com/l1mitss/github-connector-website)** · React, TypeScript, GitHub REST API  
-Look up a GitHub user or browse my public repositories by language and keyword. The app handles loading, failed requests and empty results.
+<table>
+<tr>
+<td width="80" align="center"><img src="./assets/explorer.svg" width="56" alt=""></td>
+<td><strong><a href="https://github.com/l1mitss/github-connector-website">GitHub Profile Explorer ↗</a></strong><br>
+Look up a GitHub user, then browse my public repositories by keyword or language.<br>
+<sub>React &nbsp; / &nbsp; TypeScript &nbsp; / &nbsp; GitHub REST API</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="./assets/stock.svg" width="56" alt=""></td>
+<td><strong>Inventory Management</strong><br>
+How do you find one part among 6,500? I built a search interface that takes warehouse staff from a part number to its shelf location.<br>
+<sub>React &nbsp; / &nbsp; Tailwind CSS &nbsp; / &nbsp; PostgreSQL</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="./assets/voice.svg" width="56" alt=""></td>
+<td><strong>Blind Assist</strong><br>
+A prototype that turns live camera detections into spoken cues. It prioritizes objects by apparent size and queues announcements so they don’t overlap.<br>
+<sub>Python &nbsp; / &nbsp; OpenCV &nbsp; / &nbsp; YOLOv8</sub></td>
+</tr>
+</table>
 
-**Inventory management** · React, Tailwind CSS, PostgreSQL  
-I designed a workflow for a catalog of 6,500+ spare parts. Staff can import spreadsheet data and look up a part’s shelf location, while customers can request a quote.
+## Toolkit
 
-**Blind Assist** · Python, OpenCV, YOLOv8  
-I built a prototype that turns camera detections into spoken cues. It uses the size of each detection to prioritize objects and queues speech so announcements don’t overlap.
+**Frontend** &nbsp; `React` `React Native` `TypeScript` `JavaScript` `Tailwind CSS`  
+**Data & backend** &nbsp; `Python` `SQL` `PostgreSQL` `Supabase` `Firebase`  
+**Design & tooling** &nbsp; `Figma` `Blender` `Git` `Vite`
 
-## Tools I use
+---
 
-| Area | Tools |
-| --- | --- |
-| Web and mobile | JavaScript, TypeScript, React, React Native, Tailwind CSS |
-| Data and backend | Python, SQL, PostgreSQL, Supabase, Firebase |
-| Design and development | Figma, Blender, Git, Vite |
-
-For a walkthrough of my private work, [message me on LinkedIn](https://www.linkedin.com/in/amar-sultan-fedlu/).
+Interested in a walkthrough of my private projects? **[Message me on LinkedIn →](https://www.linkedin.com/in/amar-sultan-fedlu/)**
