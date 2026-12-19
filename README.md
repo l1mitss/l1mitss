@@ -2,16 +2,16 @@
 
 I build web and mobile apps with **React** and **TypeScript**. I co-founded **Nova Solutions** and study Computer Science and Engineering at Amity University Dubai.
 
-[LinkedIn ↗](https://www.linkedin.com/in/amar-sultan-fedlu/) &nbsp; · &nbsp; [Browse my code ↗](https://github.com/l1mitss/github-connector-website)
+[LinkedIn ↗](https://www.linkedin.com/in/amar-sultan-fedlu/) &nbsp; · &nbsp; [Switchyard source ↗](https://github.com/l1mitss/switchyard)
 
 ## Selected work
 
 <table>
 <tr>
 <td width="80" align="center"><img src="./assets/explorer.svg" width="56" alt=""></td>
-<td><strong><a href="https://github.com/l1mitss/github-connector-website">GitHub Profile Explorer ↗</a></strong><br>
-Look up a GitHub user, then browse my public repositories by keyword or language.<br>
-<sub>React &nbsp; / &nbsp; TypeScript &nbsp; / &nbsp; GitHub REST API</sub></td>
+<td><strong><a href="https://github.com/l1mitss/switchyard">Switchyard · Metro routing lab ↗</a></strong><br>
+Close tracks on a 28-station metro map and replay three searches to see when fewer stops cost more time. <a href="https://l1mitss.github.io/switchyard/">Try the map →</a><br>
+<sub>JavaScript &nbsp; / &nbsp; SVG &nbsp; / &nbsp; Graph algorithms</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="./assets/stock.svg" width="56" alt=""></td>
