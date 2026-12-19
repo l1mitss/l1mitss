@@ -43,11 +43,11 @@ Which track closure would delay your trip the most? Test each segment on a 28-st
 </tr>
 </table>
 
-**[AuditDesk ↗](https://l1mitss.github.io/auditdesk/)** &nbsp; · &nbsp; [Source](https://github.com/l1mitss/auditdesk) &nbsp; · &nbsp; [Mobile preview](https://github.com/l1mitss/auditdesk/blob/main/mobile.jpg)
+**[AuditDesk ↗](https://l1mitss.github.io/auditdesk/index.html)** &nbsp; · &nbsp; [Source](https://github.com/l1mitss/auditdesk) &nbsp; · &nbsp; [Mobile preview](https://github.com/l1mitss/auditdesk/blob/main/mobile.jpg)
 
 Track security reviews on your phone, record findings offline and export a report that leaves out private notes. Projects stay in the browser.
 
-<a href="https://l1mitss.github.io/auditdesk/"><img width="100%" src="https://raw.githubusercontent.com/l1mitss/auditdesk/caa05b4672f293d176e52e0dd1af22263ad0d3c1/preview.jpg" alt="AuditDesk dashboard with a fictional storefront review"></a>
+<a href="https://l1mitss.github.io/auditdesk/index.html"><img width="100%" src="https://raw.githubusercontent.com/l1mitss/auditdesk/caa05b4672f293d176e52e0dd1af22263ad0d3c1/preview.jpg" alt="AuditDesk dashboard with a fictional storefront review"></a>
 
 ## Other work
 
