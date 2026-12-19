@@ -1,38 +1,52 @@
 <img src="./assets/cover.svg" width="100%" alt="Amar Sultan — Frontend developer in Dubai, UAE">
 
-I build web and mobile apps with **React** and **TypeScript**. I co-founded **Nova Solutions** and study Computer Science and Engineering at Amity University Dubai.
+I build web and mobile interfaces with **React** and **TypeScript**. I study Computer Science and Engineering at Amity University Dubai and co-founded Nova Solutions.
 
-[LinkedIn ↗](https://www.linkedin.com/in/amar-sultan-fedlu/) &nbsp; · &nbsp; [Switchyard source ↗](https://github.com/l1mitss/switchyard)
+[LinkedIn ↗](https://www.linkedin.com/in/amar-sultan-fedlu/) &nbsp; · &nbsp; [Explore my repositories](https://github.com/l1mitss?tab=repositories)
 
-## Selected work
+## Interactive projects
+
+**[Switchyard ↗](https://l1mitss.github.io/switchyard/)** &nbsp; · &nbsp; [Source](https://github.com/l1mitss/switchyard)
+
+Is the route with the fewest stops always the fastest? Close tracks on a 28-station metro map and replay Dijkstra, A\* and breadth-first search to find out.
+
+<a href="https://l1mitss.github.io/switchyard/"><img width="100%" src="https://raw.githubusercontent.com/l1mitss/switchyard/main/preview.webp" alt="Switchyard showing the highlighted route from West End to Airport"></a>
 
 <table>
 <tr>
-<td width="80" align="center"><img src="./assets/explorer.svg" width="56" alt=""></td>
-<td><strong><a href="https://github.com/l1mitss/switchyard">Switchyard · Metro routing lab ↗</a></strong><br>
-Close tracks on a 28-station metro map and replay three searches to see when fewer stops cost more time. <a href="https://l1mitss.github.io/switchyard/">Try the map →</a><br>
-<sub>JavaScript &nbsp; / &nbsp; SVG &nbsp; / &nbsp; Graph algorithms</sub></td>
+<td valign="top" width="50%">
+<a href="https://l1mitss.github.io/pulse/"><img width="100%" alt="Pulse interactive demo" src="https://raw.githubusercontent.com/l1mitss/pulse/main/preview.webp"></a>
+<br><strong><a href="https://l1mitss.github.io/pulse/">Pulse ↗</a></strong> · <a href="https://github.com/l1mitss/pulse">Source</a>
+<br>Track service health, simulate downtime and inspect incident recovery.
+<br><sub>Node.js · SQLite · WebSockets</sub>
+</td>
+<td valign="top" width="50%">
+<a href="https://l1mitss.github.io/querylab/"><img width="100%" alt="QueryLab interactive demo" src="https://raw.githubusercontent.com/l1mitss/querylab/main/preview.webp"></a>
+<br><strong><a href="https://l1mitss.github.io/querylab/">QueryLab ↗</a></strong> · <a href="https://github.com/l1mitss/querylab">Source</a>
+<br>Compare query plans before and after adding a database index.
+<br><sub>SQLite · WebAssembly · Workers</sub>
+</td>
 </tr>
 <tr>
-<td align="center"><img src="./assets/stock.svg" width="56" alt=""></td>
-<td><strong>Inventory Management</strong><br>
-How do you find one part among 6,500? I built a search interface that takes warehouse staff from a part number to its shelf location.<br>
-<sub>React &nbsp; / &nbsp; Tailwind CSS &nbsp; / &nbsp; PostgreSQL</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="./assets/voice.svg" width="56" alt=""></td>
-<td><strong>Blind Assist</strong><br>
-A prototype that turns live camera detections into spoken cues. It prioritizes objects by apparent size and queues announcements so they don’t overlap.<br>
-<sub>Python &nbsp; / &nbsp; OpenCV &nbsp; / &nbsp; YOLOv8</sub></td>
+<td valign="top" width="50%">
+<a href="https://l1mitss.github.io/formkit/"><img width="100%" alt="FormKit interactive demo" src="https://raw.githubusercontent.com/l1mitss/formkit/main/preview.webp"></a>
+<br><strong><a href="https://l1mitss.github.io/formkit/">FormKit ↗</a></strong> · <a href="https://github.com/l1mitss/formkit">Source</a>
+<br>Customize six form controls and copy the resulting HTML and CSS.
+<br><sub>Web Components · Playwright</sub>
+</td>
+<td valign="top" width="50%">
+<a href="https://l1mitss.github.io/digit-lens/"><img width="100%" alt="Digit Lens interactive demo" src="https://raw.githubusercontent.com/l1mitss/digit-lens/main/preview.webp"></a>
+<br><strong><a href="https://l1mitss.github.io/digit-lens/">Digit Lens ↗</a></strong> · <a href="https://github.com/l1mitss/digit-lens">Source</a>
+<br>Draw a digit and see how 64 pixels become ten model scores.
+<br><sub>Python · scikit-learn · Canvas</sub>
+</td>
 </tr>
 </table>
 
-## Toolkit
+## Other work
 
-**Frontend** &nbsp; `React` `React Native` `TypeScript` `JavaScript` `Tailwind CSS`  
-**Data & backend** &nbsp; `Python` `SQL` `PostgreSQL` `Supabase` `Firebase`  
-**Design & tooling** &nbsp; `Figma` `Blender` `Git` `Vite`
+**Inventory management** — I designed a workflow for a catalog of 6,500+ spare parts, from importing stock records to locating a part on a warehouse shelf.
 
----
+**Blind Assist** — A Python and OpenCV prototype that prioritizes camera detections by apparent size and queues spoken cues to prevent overlap.
 
-Interested in a walkthrough of my private projects? **[Message me on LinkedIn →](https://www.linkedin.com/in/amar-sultan-fedlu/)**
+**[Contact me on LinkedIn](https://www.linkedin.com/in/amar-sultan-fedlu/)** for a walkthrough of my private projects.
