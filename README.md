@@ -6,6 +6,10 @@ I build web and mobile interfaces with **React** and **TypeScript**. I study Com
 
 ## Interactive projects
 
+**[Phantom ↗](https://l1mitss.github.io/switchyard/phantom/)** &nbsp; · &nbsp; [See the result at 60 seconds](https://l1mitss.github.io/switchyard/phantom/?t=60) &nbsp; · &nbsp; [Source](https://github.com/l1mitss/switchyard/tree/main/phantom)
+
+Can one car cause a traffic jam? Change how long it brakes, watch the wave travel backwards and compare two ways drivers respond to the car ahead.
+
 **[Switchyard ↗](https://l1mitss.github.io/switchyard/?v=e5af889e)** &nbsp; · &nbsp; [Source](https://github.com/l1mitss/switchyard)
 
 Which track closure would delay your trip the most? Test each segment on a 28-station metro map, compare Dijkstra, A\* and breadth-first search, then save the journey.
